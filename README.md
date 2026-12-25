@@ -1,32 +1,44 @@
-# Robin Winslow
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Robin Winslow, Full Stack Software Engineer. TypeScript, React, Node.js and AWS." width="100%">
+</picture>
+</p>
 
-**Full Stack Software Engineer · UK**
+I build web applications and the services behind them, mostly in digital health and banking. I like following a problem from what someone sees on screen back to the API or database change that caused it.
 
-I build web applications and the services behind them. I work mainly with TypeScript, Node.js, React and AWS. I particularly enjoy tracking a problem from what someone sees on screen back to the API or database change that caused it.
+**[Portfolio](https://robin-winslow.netlify.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/robinwinslow/)** &nbsp;·&nbsp; **[Email](mailto:robinwinslow88@gmail.com)**
 
-[LinkedIn](https://www.linkedin.com/in/robinwinslow/) · [Portfolio](https://robin-winslow.netlify.app) · [Email](mailto:robinwinslow88@gmail.com)
+## Selected work
 
-## A project to explore
+| Result | What I did |
+| :-- | :-- |
+| **200% text scaling** | Adapted nearly every screen of Careology's patient app for larger text on iOS and Android. |
+| **500 to 275 ms** | Cut the average response time of Node.js REST APIs at Infosys. |
+| **Six AI skills** | Built Claude Code skills for planning and code review, used by five engineers at Careology. |
+| **1,000 fewer lines** | Moved duplicated MongoDB queries at AgileKinetic into one shared, tested library. |
 
-### [Smartzer · User management application](https://github.com/robinwinslow/smartzer)
+## Projects
 
-I built Smartzer as a full stack technical assessment. The React client and Express API share TypeScript definitions in an Nx workspace. The API stores user records in PostgreSQL using Prisma.
+**[queue-driven-two-factor](https://github.com/robinwinslow/queue-driven-two-factor)** · NestJS, SQS, RabbitMQ<br>
+An API and worker that switch message brokers through configuration, with no code changes.
 
-| Explore the code | What you'll find |
-| --- | --- |
-| [Shared types](https://github.com/robinwinslow/smartzer/tree/main/shared-types) | The user model shared by the client and API. |
-| [Database schema](https://github.com/robinwinslow/smartzer/blob/main/backend/prisma/schema.prisma) | How user records are represented in PostgreSQL. |
-| [Frontend tests](https://github.com/robinwinslow/smartzer/tree/main/frontend-e2e) | Cypress tests that exercise user workflows in a browser. |
+**[level-connector](https://github.com/robinwinslow/level-connector)** · React, Express, Prisma, PostgreSQL<br>
+Syncs workforce data from CSV files. Invalid rows are reported without stopping the rest.
 
-## Selected engineering work
+**[Feedback-Board](https://github.com/robinwinslow/Feedback-Board)** · React, tRPC, Drizzle, PostgreSQL<br>
+A small full stack app with end-to-end type safety between the API and the interface.
 
-- **Careology** · Worked across the patient and clinician apps, the shared UI library and backend services. Reworked layouts across nearly every patient screen so people could use text sizes up to 200% on iOS and Android.
-- **Skin Analytics** · Built the API, database and admin interface changes that let clinical staff clear image-retake flags when a remote assessment was stuck.
-- **AgileKinetic** · Moved duplicated MongoDB queries into a shared library, removed around 1,000 lines of repeated code and added tests for more than 30 database functions.
-- **Infosys** · Built Node.js REST APIs and reduced average response times from 500 ms to 275 ms.
+**[smartzer](https://github.com/robinwinslow/smartzer)** · React, Express, Prisma, Nx<br>
+A user management app, built as a technical assessment with Cypress tests and Docker.
 
-## How I work
+## Toolbox
 
-I use Claude Code and Codex throughout development, from planning changes to writing, testing and reviewing code. At Careology, I built six Claude Code skills for planning and code review, used by five engineers. They shortened pull request reviews and helped us catch defects earlier.
+**Frontend** &nbsp; React, Next.js, React Native, Redux, Apollo Client<br>
+**Backend** &nbsp; Node.js, Express, GraphQL, REST, PostgreSQL, MySQL, MongoDB, Redis<br>
+**Cloud** &nbsp; AWS Lambda, SQS, SES, CDK, CloudWatch<br>
+**Quality** &nbsp; Jest, Vitest, Cypress, Playwright, WCAG
 
-I’m studying part-time for an MSc in Data Science and AI at the University of Liverpool. I also share technical writing on [Medium](https://medium.com/@robinmelsaw) and videos on [YouTube](https://www.youtube.com/channel/UCx8dKipgs9gyaracxOsDuqw).
+---
+
+Studying part-time for an MSc in Data Science and AI at the University of Liverpool. I also write on [Medium](https://medium.com/@robinmelsaw) and make videos on [YouTube](https://www.youtube.com/channel/UCx8dKipgs9gyaracxOsDuqw).
