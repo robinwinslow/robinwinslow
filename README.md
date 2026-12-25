@@ -4,19 +4,19 @@
 
 I build web applications and the services behind them. I work mainly with TypeScript, Node.js, React and AWS. I particularly enjoy tracking a problem from what someone sees on screen back to the API or database change that caused it.
 
-[LinkedIn](https://www.linkedin.com/in/robinwinslow/) · [Portfolio](https://robin-winters.netlify.app) · [Email](mailto:robinwinslow88@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/robinwinslow/) · [Portfolio](https://robin-winslow.netlify.app) · [Email](mailto:robinwinslow88@gmail.com)
 
 ## A project to explore
 
-### [Smartzer · User management application](https://github.com/robinucar/smartzer)
+### [Smartzer · User management application](https://github.com/robinwinslow/smartzer)
 
 I built Smartzer as a full stack technical assessment. The React client and Express API share TypeScript definitions in an Nx workspace. The API stores user records in PostgreSQL using Prisma.
 
 | Explore the code | What you'll find |
 | --- | --- |
-| [Shared types](https://github.com/robinucar/smartzer/tree/main/shared-types) | The user model shared by the client and API. |
-| [Database schema](https://github.com/robinucar/smartzer/blob/main/backend/prisma/schema.prisma) | How user records are represented in PostgreSQL. |
-| [Frontend tests](https://github.com/robinucar/smartzer/tree/main/frontend-e2e) | Cypress tests that exercise user workflows in a browser. |
+| [Shared types](https://github.com/robinwinslow/smartzer/tree/main/shared-types) | The user model shared by the client and API. |
+| [Database schema](https://github.com/robinwinslow/smartzer/blob/main/backend/prisma/schema.prisma) | How user records are represented in PostgreSQL. |
+| [Frontend tests](https://github.com/robinwinslow/smartzer/tree/main/frontend-e2e) | Cypress tests that exercise user workflows in a browser. |
 
 ## Selected engineering work
 
@@ -27,6 +27,6 @@ I built Smartzer as a full stack technical assessment. The React client and Expr
 
 ## How I work
 
-I use Claude Code and Codex throughout development, from planning changes to writing, testing and reviewing code. At Careology, I built two reusable Claude Code skills for the team. One helped us discuss implementation plans before writing code. The other helped reviewers catch defects before changes reached QA.
+I use Claude Code and Codex throughout development, from planning changes to writing, testing and reviewing code. At Careology, I built six Claude Code skills for planning and code review, used by five engineers. They shortened pull request reviews and helped us catch defects earlier.
 
 I’m studying part-time for an MSc in Data Science and AI at the University of Liverpool. I also share technical writing on [Medium](https://medium.com/@robinmelsaw) and videos on [YouTube](https://www.youtube.com/channel/UCx8dKipgs9gyaracxOsDuqw).
